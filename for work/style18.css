@@ -1,0 +1,16 @@
+body {
+  display: grid;
+  background-color: black;
+}
+.container {
+  grid-template-columns: repeat(5,1fr);
+  grid-template-rows: repeat(2,1fr);
+}
+div {
+  background-color: aqua;
+}
+
+.box {
+grid-column-start: 1;
+grid-column-end: 4;
+}

@@ -1,0 +1,28 @@
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #e6afed;
+  background: linear-gradient(
+    0deg,
+    rgba(230, 175, 237, 1) 0%,
+    rgba(197, 91, 227, 1) 67%
+  );
+  font-family: Arial;
+  height: 100vh;
+  overflow: hidden;
+}
+h2 {
+  color: white;
+}
+img {
+  height: 600px;
+  width: 350px;
+}
+div {
+  display: flex;
+  height: 600px;
+  width: 700px;
+  background-color: black;
+}

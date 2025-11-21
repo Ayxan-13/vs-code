@@ -1,0 +1,31 @@
+.container {
+  width: 550px;
+  display: flex;
+  background-color: #ffc000;
+  gap: 40px;
+  margin: 75px auto;
+}
+.column {
+  background-color: white;
+  padding: 10px;
+  margin: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 1px solid #4f6278;
+}
+.box {
+  width: 100px;
+  height: 100px;
+  border: 1px solid #4f6278;
+  margin-top: 5px;
+}
+.blue {
+  background-color: #01b1f0;
+}
+.red {
+  background-color: #ff0000;
+}
+.green {
+  background-color: #4aff20;
+}

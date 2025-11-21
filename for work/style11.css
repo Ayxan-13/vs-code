@@ -1,0 +1,31 @@
+div {
+  width: 100px;
+  height: 100px;
+  background-color: #393c41;
+}
+body {
+  background-color: #121417;
+  margin: 0px;
+  margin-left: 20px;
+}
+h4 {
+  color: white;
+}
+.shadow {
+  box-shadow: 7px 6px red;
+}
+.shadow1 {
+  box-shadow: -7px -7px red;
+}
+.shadow2 {
+  box-shadow: 4px 3px 4px red;
+}
+.shadow3 {
+  box-shadow: -7px -7px 6px red;
+}
+.shadow4 {
+  box-shadow: -1px -3px 5px 3px red;
+}
+.shadow5 {
+  box-shadow:inset 1px -3px 6px 2px red;
+}

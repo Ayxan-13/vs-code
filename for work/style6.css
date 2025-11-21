@@ -1,0 +1,22 @@
+img{
+    border-radius: 5px;
+}
+table{
+margin: 0 auto;
+border: 2px white solid;
+border-collapse: collapse;
+height: 400%;
+}
+td{
+    color: white;
+}
+td,tr{
+    color: white;
+    border: 2px white solid;
+}
+img{
+    width: 150px;
+}
+img:hover {
+    transform: scale(1.2);
+}

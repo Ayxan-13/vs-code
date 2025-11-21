@@ -1,0 +1,16 @@
+table {
+  border: 3px solid black;
+  border-collapse: collapse;
+}
+th,
+td {
+  border: 3px solid black;
+}
+td:hover {
+  background-color: red;
+  transform: scale(1.4);
+}
+th:hover {
+  background-color: red;
+  transform: scale(1.4);
+}

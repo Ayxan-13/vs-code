@@ -1,0 +1,18 @@
+a:visited {
+  color: red;
+}
+a:hover {
+  color: rgb(0, 255, 47);
+}
+a {
+  text-decoration: none;
+}
+a:active {
+  color: pink;
+}
+a:link {
+  color: orange;
+}
+body{
+    text-align: center;
+}

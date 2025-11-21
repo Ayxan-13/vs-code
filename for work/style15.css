@@ -1,0 +1,70 @@
+body {
+  background: #00d0ff;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 208, 255, 1) 61%,
+    rgba(3, 89, 135, 1) 100%
+  );
+  justify-items: center;
+  align-items: center;
+  font-family: Arial;
+}
+.container {
+  margin-top: 100px;
+  width: 400px;
+  height: 500px;
+  background-color: white;
+  border-radius: 20px;
+}
+button:hover {
+  cursor: pointer;
+}
+h2 {
+  margin-left: 20px;
+  padding-top: 30px;
+}
+p {
+  margin-left: 20px;
+}
+form {
+  margin: 20px;
+  color: gray;
+}
+label {
+  display: block;
+  padding-bottom: 4px;
+  padding-top: 4px;
+}
+.text-input {
+  display: block;
+  width: 90%;
+  border-radius: 5px;
+  color: gray;
+  border: 1px solid rgb(186, 185, 185);
+  margin-bottom: 6px;
+  margin-top: 6px;
+  padding: 10px;
+}
+
+textarea {
+  display: block;
+  border-radius: 10px;
+  width: 90%;
+  height: 70px;
+  padding: 10px;
+  border: 1px solid rgb(186, 185, 185);
+  margin-bottom: 6px;
+  margin-top: 6px;
+}
+.checkbox {
+  width: 70%;
+  justify-content: center;
+  align-items: center;
+}
+.submit {
+  background-color: #67a6ff;
+  color: white;
+  padding: 7px;
+  border-radius: 5px;
+  border: none;
+}

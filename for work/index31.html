@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style23.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Свяжитесь с нами</h1>
+        <p>Форма адаптивна на мобильныx</p>
+        <hr>
+        <form action="#">
+            <div class="inputs">
+                <label for="nameInp">
+                    Имя*
+                    <input type="text" placeholder="Name" id="nameInp">
+                </label>
+                <label for="emailInp">
+                    Email*
+                    <input type="text" placeholder="Email" id="emailInp">
+                </label>
+                <label for="phoneInp">
+                    Телефон*
+                    <input type="text" placeholder="Phone" id="phoneInp">
+                </label>
+                <label for="themeInp">
+                    Тема*
+                    <select id="themeInp">
+                        <option value="#">Выберите тему</option>
+                    </select>
+                </label>
+            </div>
+            <label for="messageInp">
+                Message*
+                <textarea id="messageInp" placeholder="Message"></textarea>
+            </label>
+
+            <div class="checkbox">
+                <input type="checkbox" id="agree">
+                <label for="agree">Я согласен с условиями обработки данныx *</label>
+            </div>
+
+            <div class="actions">
+                <p>Поля с * обязательны</p>
+                <button type="submit" id="sendBtn">Отправить</button>
+            </div> 
+        </form>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,29 @@
+button:hover {
+  background-color: greenyellow;
+}
+a:active {
+}
+li:first-child {
+  color: aqua;
+}
+input {
+  border: 1px solid black;
+}
+input:focus {
+  border: 2px solid red;
+  outline: none;
+}
+div:empty {
+  background-color: gray;
+}
+div {
+  width: 10px;
+  height: 10px;
+  padding: 10px;
+}
+.click {
+  color: aquamarine;
+}
+.click:visited {
+  color: blueviolet;
+}
